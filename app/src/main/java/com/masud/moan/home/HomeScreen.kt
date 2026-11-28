@@ -60,7 +60,7 @@ fun HomeScreen(
     val cardBorder = colorScheme.surfaceVariant
     val onPageColor = colorScheme.onBackground
     val thumbBg = colorScheme.surfaceVariant
-    val tools = ToolRoute.entries.filter { it != ToolRoute.HOME }
+    val tools = ToolRoute.entries.filter { it != ToolRoute.HOME && it != ToolRoute.UPDATE }
 
     // STATUS BAR (2026-11-28 fix41): Home never set the bar
     // colours, so in LIGHT mode the bar kept enableEdgeToEdge's

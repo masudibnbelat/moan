@@ -1,4 +1,0 @@
-#Sun Nov 29 00:16:09 BDT 2026
-base.0=/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
-renamed.0=classes.dex
-path.0=classes.dex

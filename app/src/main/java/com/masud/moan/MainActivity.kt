@@ -105,6 +105,7 @@ import com.masud.moan.navigation.ToolRoute
 import com.masud.moan.network.NetworkScreen
 import com.masud.moan.spy.SpyScreen
 import com.masud.moan.thirdeye.ThirdEyeScreen
+import com.masud.moan.update.UpdateScreen
 import com.masud.moan.ui.drawerSwipe
 import com.masud.moan.ui.theme.MoanTheme
 import com.masud.moan.ui.theme.ThemePrefs
@@ -338,6 +339,9 @@ private fun ToolsHub(
                         darkTheme = darkTheme
                     )
                     ToolRoute.THIRD_EYE -> ThirdEyeScreen(
+                        darkTheme = darkTheme
+                    )
+                    ToolRoute.UPDATE -> UpdateScreen(
                         darkTheme = darkTheme
                     )
                     }

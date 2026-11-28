@@ -1,7 +1,0 @@
-com.masud.moan.app-pngs-0 /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/build/generated/res/pngs/debug
-com.masud.moan.app-updated_navigation_xml-1 /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/build/generated/updated_navigation_xml/debug
-com.masud.moan.app-packageDebugResources-2 /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-com.masud.moan.app-packageDebugResources-3 /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-com.masud.moan.app-debug-4 /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/build/intermediates/merged_res/debug/mergeDebugResources
-com.masud.moan.app-debug-5 /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/debug/res
-com.masud.moan.app-main-6 /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/res

@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="accessibility_service_description">Lets Moan open the Power Menu and Lock Screen from Hardcore.</string>
-    <string name="app_lock_service_description">Lets Moan lock apps, and open the Power Menu, Lock Screen and Screenshot from the floating ball panel.</string>
-    <style name="Theme.Moan" parent="android:Theme.Material.Light.NoActionBar"/>
-</resources>

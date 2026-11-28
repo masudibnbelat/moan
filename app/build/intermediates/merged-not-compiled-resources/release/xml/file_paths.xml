@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Location: app/src/main/res/xml/file_paths.xml -->
-<!-- FileProvider paths: cache-path for Spy decrypted temp .mp4
-     (play), files-path for Spy internal files and Clipboard images. -->
-<paths>
-    <cache-path name="spy" path="." />
-    <files-path name="spy_files" path="spy/" />
-    <files-path name="clipboard_images" path="clipboard_images/" />
-</paths>
