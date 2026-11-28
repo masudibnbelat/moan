@@ -151,6 +151,8 @@ import androidx.core.content.ContextCompat
 import com.masud.moan.spy.SpyService
 import com.masud.moan.spy.SpyScreenRecordService
 import com.masud.moan.applock.AppLockService
+import com.masud.moan.ui.theme.GreyCard
+import com.masud.moan.ui.theme.GreyRaised
 import com.masud.moan.ui.theme.MoanTheme
 import com.masud.moan.ui.theme.ThemePrefs
 
@@ -231,22 +233,27 @@ class BallPanelActivity : ComponentActivity() {
             // MainActivity does — MoanTheme's default is the system
             // theme, which ignores the sun / moon button.
             val darkTheme = ThemePrefs.isDark(applicationContext, isSystemInDarkTheme())
-            // THEME VARIABLES + % SIZES (2026-11-20): the panel
-            // used to carry its own hardcoded dark/light scheme
-            // (#0E0E0E / white) and fixed dp sizes. Now it reads
-            // the app theme (MoanTheme) and sizes itself as a
-            // % of the window, so it follows the theme and fits
-            // any screen. The card is the theme's background
-            // (dark #1F1F1F - the theme's darkest grey; the
-            // panel's exact #0E0E0E is not in the palette), the
-            // circles are surfaceContainer. The colour names
+            // THEME VARIABLES + % SIZES: the panel used to
+            // carry its own hardcoded dark/light scheme
+            // (#0E0E0E / white) and fixed dp sizes. Now it
+            // reads the app theme (MoanTheme) and sizes itself
+            // as a % of the window, so it follows the theme
+            // and fits any screen. PANEL GREY (2026-11-29
+            // fix42): in dark mode the card is GreyCard
+            // #333333 and the circles are GreyRaised #434343
+            // — the grey from the user's screenshots, set
+            // explicitly. The old code used the theme's
+            // background (pure black) + a tonal-elevation
+            // tint that was supposed to lift it to grey and
+            // did not, so the panel came out completely
+            // black. Light mode is untouched. The colour names
             // (cardBg / onCard / thumbBg) are kept, so the
             // button call sites below do not change.
             MoanTheme(darkTheme = darkTheme) {
                 val colorScheme = MaterialTheme.colorScheme
-                val cardBg = colorScheme.background
+                val cardBg = if (darkTheme) GreyCard else colorScheme.background
                 val onCard = colorScheme.onBackground
-                val thumbBg = colorScheme.surfaceContainer
+                val thumbBg = if (darkTheme) GreyRaised else colorScheme.surfaceContainer
                 // Minimal animation: one quick fade + tiny scale-in.
                 AnimatedVisibility(
                     visible = true,
@@ -275,19 +282,18 @@ class BallPanelActivity : ComponentActivity() {
                             shape = RoundedCornerShape(minDim * 0.071f),
                             color = cardBg,
                             contentColor = onCard,
-                            // The card colour is the picture's
-                            // colour: background + the tonal tint.
-                            // A Surface tints its colour with the
-                            // theme's surface tint, and that tint is
-                            // what makes this card the lighter grey
-                            // in the user's screenshot (measured
-                            // #333333) instead of flat background.
-                            // The toolbar's card is the same Surface
-                            // with the same tint, so the two windows
+                            // The card colour is set explicitly
+                            // (GreyCard #333333 in dark mode, see
+                            // above) — NO tonal elevation any more:
+                            // the tint was supposed to lift the
+                            // black card to grey and did not, so
+                            // the panel came out completely black.
+                            // The toolbar's card uses the same
+                            // explicit colours, so the two windows
                             // cannot differ. NO shadow (the user
                             // wants the flat look from the picture):
-                            // the shadow is 0, only the tint stays.
-                            tonalElevation = minDim * 0.02f,
+                            // the shadow is 0.
+                            tonalElevation = 0.dp,
                             shadowElevation = 0.dp
                         ) {
                             Column(

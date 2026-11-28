@@ -98,10 +98,13 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.masud.moan.applock.AppLockService
 import com.masud.moan.hardcore.FloatingBallService
+import com.masud.moan.ui.theme.GreyCard
+import com.masud.moan.ui.theme.GreyRaised
 import com.masud.moan.ui.theme.MoanTheme
 import com.masud.moan.ui.theme.ThemePrefs
 import kotlinx.coroutines.delay
@@ -184,24 +187,24 @@ class SpyScreenRecordToolbarActivity : ComponentActivity() {
                     ) {
                         // Same construction as the ball panel's
                         // card (a Surface, not a Card), and the
-                        // same tint: the card colour is the
-                        // picture's colour - background + the
-                        // tonal tint, which makes it the lighter
-                        // grey (measured #333333) instead of flat
-                        // background. Both windows use the same
-                        // Surface with the same tint, so they
-                        // cannot differ. NO shadow (the user wants
-                        // the flat look from the picture): the
-                        // shadow is 0, only the tint stays.
+                        // same explicit colours (fix42): GreyCard
+                        // #333333 in dark mode, NO tonal elevation
+                        // — the tint was supposed to lift the
+                        // black card to grey and did not, so the
+                        // toolbar came out black too. Both windows
+                        // use the same colours, so they cannot
+                        // differ. NO shadow (the user wants the
+                        // flat look from the picture): the shadow
+                        // is 0.
                         Surface(
                             // Consume taps on the card so they do
                             // not fall through to the dim background
                             // (which closes the panel).
                             modifier = Modifier.fillMaxWidth(0.82f).clickable {},
                             shape = RoundedCornerShape(cornerCard),
-                            color = colorScheme.background,
+                            color = if (darkTheme) GreyCard else colorScheme.background,
                             contentColor = colorScheme.onBackground,
-                            tonalElevation = minDim * 0.02f,
+                            tonalElevation = 0.dp,
                             shadowElevation = 0.dp
                         ) {
                             Column(
@@ -483,9 +486,14 @@ private fun ToolButton(
     onClick: () -> Unit
 ) {
     val colorScheme = MaterialTheme.colorScheme
+    // Same grey circles as the ball panel (fix42): read the
+    // SAVED theme here so the toolbar matches the panel
+    // without threading a parameter through 9 call sites.
+    val context = LocalContext.current
+    val darkTheme = ThemePrefs.isDark(context, isSystemInDarkTheme())
     val buttonBg = when {
         selected -> colorScheme.onBackground
-        else -> colorScheme.surfaceContainer
+        else -> if (darkTheme) GreyRaised else colorScheme.surfaceContainer
     }
     val iconTint = when {
         danger -> colorScheme.error

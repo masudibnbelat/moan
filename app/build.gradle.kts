@@ -5,14 +5,51 @@
 // 'kotlin', as there is an extension already registered".
 // Keep only the Compose compiler plugin. kotlinOptions is
 // also gone — JVM target now lives in kotlin.compilerOptions.
+import java.io.FileInputStream
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+// RELEASE SIGNING (2026-11-29 fix43 — `skoll release 1.0.1`
+// built OK but failed with "APK is NOT signed"): the release
+// keystore lives outside the repo (~/.skoll/keystore/
+// release.keystore); skoll writes its path + passwords into
+// local.properties (gitignored) as releaseStoreFile /
+// releaseStorePassword / releaseKeyAlias / releaseKeyPassword.
+// This project was generated before the skoll template grew
+// this block, so Gradle built the release APK UNSIGNED and
+// skoll refused it. NOTE: do NOT use java.util.Properties()
+// here — in a Gradle Kotlin DSL script `java` resolves to the
+// Java plugin extension, so `java.util` fails with
+// "Unresolved reference 'util'". Import the class and use the
+// simple name.
+val releaseKeystoreProps = Properties()
+val localPropsFile = rootProject.file("local.properties")
+if (localPropsFile.exists()) {
+    releaseKeystoreProps.load(FileInputStream(localPropsFile))
+}
+val hasReleaseKey = listOf(
+    "releaseStoreFile", "releaseStorePassword",
+    "releaseKeyAlias", "releaseKeyPassword"
+).all { releaseKeystoreProps.containsKey(it) }
+
 android {
     namespace = "com.masud.moan"
     compileSdk = 36
+
+    signingConfigs {
+        if (hasReleaseKey) {
+            create("release") {
+                storeFile = file(releaseKeystoreProps.getProperty("releaseStoreFile"))
+                storePassword = releaseKeystoreProps.getProperty("releaseStorePassword")
+                keyAlias = releaseKeystoreProps.getProperty("releaseKeyAlias")
+                keyPassword = releaseKeystoreProps.getProperty("releaseKeyPassword")
+            }
+        }
+    }
 
     defaultConfig {
         applicationId = "com.masud.moan"
@@ -24,6 +61,7 @@ android {
 
     buildTypes {
         release {
+            if (hasReleaseKey) signingConfig = signingConfigs.getByName("release")
             // Smaller APK (2026-11-27, user: lightweight app):
             // R8 strips unused code + unused resources (the big
             // win is the unused icon / CameraX leftovers).

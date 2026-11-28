@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/assets"/></dataSet><dataSet config="release" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/release/assets"/></dataSet></merger>

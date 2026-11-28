@@ -1,0 +1,580 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:3:1-186:12
+INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:3:1-186:12
+INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:3:1-186:12
+INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:3:1-186:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/professor/.gradle/caches/9.3.1/transforms/2fd585e4d51830f3feb5f8703e22cb30/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7ee5a3dcfcf1b56b92f39c001c25a961/transformed/material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/9fc7a13e60a540169c85ff56483068f7/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/a012a312f0c595b1af3dbe6275b463f4/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/ec40280107a06512e9843f5dc2780437/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7a5495dc4e8cf2d107a9965fee8ff179/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/bba41cb8552350628e96bb333bc4f7ae/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/ea457782bb80f8a1624a500d1124ee87/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/5bd20fec98d1f24fa81d37f14fe7823f/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/c4d8a3f31dedbe6530ca01a1e6e0671b/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/abb88f5b967eb6f2c735964fda0086cc/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/professor/.gradle/caches/9.3.1/transforms/f742f2718040e3d540c24507ad1afcf0/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/professor/.gradle/caches/9.3.1/transforms/ebd570944cb2dcb975fdfac04e2641fc/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/36e9fe07d1d3655162e7a50db207c12f/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/fedbbe220a9f4b4eec0510636cade8ff/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/00f0611214855001a0e88791bdde09c0/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/e3fa8108f8dbf0890eb92aed28d73a8f/transformed/activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/0fc4372dda6dd0493b917617bc0c4f6f/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/professor/.gradle/caches/9.3.1/transforms/5f5a088d02bfcafd9e1f629cb3608b98/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/e4ab5844cec9bda60a01719eeb959097/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/2a348815e1111b426cb89482819a084c/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/a70bd638981db3aff4f66434fa9bf256/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/0e462b9da63a4c3dd23de234c7014d45/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/3a9dc86e39cc87a6a543ac0e82ac7e9d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/fefacd3c7873baf8f6a36bd1c08c43e1/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/a463f1c2e830034a77aff95dd696a2c5/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/a20d9ccc279c994dbdf9a13cac1ce549/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/7d1d2370545901de92f80dadb0a4645c/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/d0f9522b8d545aab3a52ca7aebcd2ed3/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/1dccd7c48dda041e70822c809b89f93c/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/dcef6b2b0153bab94c3838b07c685d5c/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7dfd9a53174e7c02c9ea22b371886f99/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/1a1f690303a8091819531c9842374616/transformed/savedstate-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-ktx:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/86a295cda953cbe3d45e3c84fa1b1ff6/transformed/core-ktx-1.16.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/professor/.gradle/caches/9.3.1/transforms/78ee137a9fe4130e129ca1283ad5d882/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/5284df4970366f7e2ba08b6c8a8297f5/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/52dd4858882cb099cd0b1602fe3de02a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/85457a017ce0eb6df1dd9bdd44b03e47/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/be864249aee6a9e2f7e6d8e036121a25/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/professor/.gradle/caches/9.3.1/transforms/3e3650c9eea4e44ec1bf36601354aaf3/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/professor/.gradle/caches/9.3.1/transforms/b66ee2a11d42799c4aebcee277822b48/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:3:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:6:5-80
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:6:22-77
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:7:5-78
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:7:22-75
+uses-permission#android.permission.WRITE_SETTINGS
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:8:5-73
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:8:22-70
+uses-permission#android.permission.CAMERA
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:9:5-65
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:9:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:10:5-71
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:10:22-68
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:11:5-68
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:11:22-65
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:12:5-77
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:12:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:13:5-94
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:13:22-91
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:14:5-89
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:14:22-86
+uses-permission#android.permission.FOREGROUND_SERVICE_CAMERA
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:15:5-84
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:15:22-81
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:16:5-88
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:16:22-85
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:17:5-87
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:17:22-84
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:18:5-77
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:18:22-74
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:19:5-81
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:19:22-78
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:20:5-75
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:20:22-72
+uses-feature#android.hardware.camera
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:22:5-85
+	android:required
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:22:58-82
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:22:19-57
+application
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:24:5-184:19
+INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:24:5-184:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/52dd4858882cb099cd0b1602fe3de02a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/52dd4858882cb099cd0b1602fe3de02a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/be864249aee6a9e2f7e6d8e036121a25/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/be864249aee6a9e2f7e6d8e036121a25/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:29:9-35
+	android:label
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:28:9-29
+	android:roundIcon
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:27:9-54
+	android:icon
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:26:9-43
+	android:allowBackup
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:25:9-35
+	android:theme
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:30:9-42
+activity#com.masud.moan.MainActivity
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:31:9-39:20
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:33:13-36
+	android:theme
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:34:13-46
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:32:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:35:13-38:29
+action#android.intent.action.MAIN
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:36:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:37:17-77
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:37:27-74
+activity#com.masud.moan.hardcore.BallPanelActivity
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:41:9-48:75
+	android:excludeFromRecents
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:44:13-46
+	android:launchMode
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:45:13-43
+	android:noHistory
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:46:13-37
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:43:13-37
+	android:theme
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:48:13-72
+	android:taskAffinity
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:47:13-60
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:42:13-55
+activity#com.masud.moan.spy.SpyScreenRecordToolbarActivity
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:55:9-61:75
+	android:excludeFromRecents
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:58:13-46
+	android:launchMode
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:59:13-43
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:57:13-37
+	android:theme
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:61:13-72
+	android:taskAffinity
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:60:13-58
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:56:13-63
+activity#com.masud.moan.spy.ScreenRecordStarterActivity
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:63:9-70:75
+	android:excludeFromRecents
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:66:13-46
+	android:launchMode
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:67:13-43
+	android:noHistory
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:68:13-37
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:65:13-37
+	android:theme
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:70:13-72
+	android:taskAffinity
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:69:13-63
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:64:13-60
+activity#com.masud.moan.network.WhatsAppOpenerActivity
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:79:9-100:20
+	android:label
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:83:13-45
+	android:excludeFromRecents
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:82:13-46
+	android:launchMode
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:84:13-43
+	android:noHistory
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:85:13-37
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:81:13-36
+	android:theme
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:86:13-72
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:80:13-59
+intent-filter#action:name:android.intent.action.DIAL+action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:tel
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:87:13-93:29
+action#android.intent.action.VIEW
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:88:17-69
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:88:25-66
+action#android.intent.action.DIAL
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:89:17-69
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:89:25-66
+category#android.intent.category.DEFAULT
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:90:17-76
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:90:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:91:17-78
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:91:27-75
+data
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:92:17-46
+	android:host
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:98:46-66
+	android:scheme
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:92:23-43
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:wa.me+data:scheme:https
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:94:13-99:29
+service#com.masud.moan.hardcore.FloatingBallService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:102:9-105:58
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:104:13-37
+	android:foregroundServiceType
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:105:13-55
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:103:13-57
+service#com.masud.moan.hardcore.OrientationService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:106:9-108:40
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:108:13-37
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:107:13-56
+service#com.masud.moan.clipboard.ClipboardService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:109:9-112:56
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:111:13-37
+	android:foregroundServiceType
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:112:13-53
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:110:13-55
+service#com.masud.moan.thirdeye.ScreenRecordService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:113:9-116:63
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:115:13-37
+	android:foregroundServiceType
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:116:13-60
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:114:13-57
+service#com.masud.moan.thirdeye.ScreenStreamService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:117:9-120:63
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:119:13-37
+	android:foregroundServiceType
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:120:13-60
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:118:13-57
+service#com.masud.moan.thirdeye.CameraLiveService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:121:9-124:54
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:123:13-37
+	android:foregroundServiceType
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:124:13-51
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:122:13-55
+service#com.masud.moan.spy.SpyService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:125:9-128:65
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:127:13-37
+	android:foregroundServiceType
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:128:13-62
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:126:13-43
+service#com.masud.moan.spy.SpyScreenRecordService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:129:9-132:63
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:131:13-37
+	android:foregroundServiceType
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:132:13-60
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:130:13-55
+service#com.masud.moan.hardcore.PowerService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:134:9-144:19
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:136:13-37
+	android:permission
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:137:13-79
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:135:13-50
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:138:13-140:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:139:17-92
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:139:25-89
+meta-data#android.accessibilityservice
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:141:13-143:72
+	android:resource
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:143:17-69
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:142:17-60
+service#com.masud.moan.applock.AppLockService
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:146:9-157:19
+	android:label
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:149:13-33
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:148:13-37
+	android:permission
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:150:13-79
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:147:13-51
+receiver#com.masud.moan.hardcore.OrientationBootReceiver
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:159:9-165:20
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:161:13-37
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:160:13-61
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:162:13-164:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:163:17-79
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:163:25-76
+receiver#com.masud.moan.clipboard.ClipboardBootReceiver
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:167:9-173:20
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:169:13-37
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:168:13-60
+provider#androidx.core.content.FileProvider
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:175:9-183:20
+	android:grantUriPermissions
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:179:13-47
+	android:authorities
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:177:13-62
+	android:exported
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:178:13-37
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:176:13-62
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:180:13-182:54
+	android:resource
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:182:17-51
+	android:name
+		ADDED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:181:17-67
+uses-sdk
+INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/professor/.gradle/caches/9.3.1/transforms/2fd585e4d51830f3feb5f8703e22cb30/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/professor/.gradle/caches/9.3.1/transforms/2fd585e4d51830f3feb5f8703e22cb30/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7ee5a3dcfcf1b56b92f39c001c25a961/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7ee5a3dcfcf1b56b92f39c001c25a961/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/9fc7a13e60a540169c85ff56483068f7/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/9fc7a13e60a540169c85ff56483068f7/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/a012a312f0c595b1af3dbe6275b463f4/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/a012a312f0c595b1af3dbe6275b463f4/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/ec40280107a06512e9843f5dc2780437/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/ec40280107a06512e9843f5dc2780437/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7a5495dc4e8cf2d107a9965fee8ff179/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7a5495dc4e8cf2d107a9965fee8ff179/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/bba41cb8552350628e96bb333bc4f7ae/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/bba41cb8552350628e96bb333bc4f7ae/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/ea457782bb80f8a1624a500d1124ee87/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/ea457782bb80f8a1624a500d1124ee87/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/5bd20fec98d1f24fa81d37f14fe7823f/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/5bd20fec98d1f24fa81d37f14fe7823f/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/c4d8a3f31dedbe6530ca01a1e6e0671b/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/c4d8a3f31dedbe6530ca01a1e6e0671b/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/abb88f5b967eb6f2c735964fda0086cc/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/abb88f5b967eb6f2c735964fda0086cc/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/professor/.gradle/caches/9.3.1/transforms/f742f2718040e3d540c24507ad1afcf0/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/professor/.gradle/caches/9.3.1/transforms/f742f2718040e3d540c24507ad1afcf0/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/professor/.gradle/caches/9.3.1/transforms/ebd570944cb2dcb975fdfac04e2641fc/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/professor/.gradle/caches/9.3.1/transforms/ebd570944cb2dcb975fdfac04e2641fc/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/36e9fe07d1d3655162e7a50db207c12f/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/36e9fe07d1d3655162e7a50db207c12f/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/fedbbe220a9f4b4eec0510636cade8ff/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/fedbbe220a9f4b4eec0510636cade8ff/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/00f0611214855001a0e88791bdde09c0/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/00f0611214855001a0e88791bdde09c0/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/e3fa8108f8dbf0890eb92aed28d73a8f/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/professor/.gradle/caches/9.3.1/transforms/e3fa8108f8dbf0890eb92aed28d73a8f/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/0fc4372dda6dd0493b917617bc0c4f6f/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/0fc4372dda6dd0493b917617bc0c4f6f/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/professor/.gradle/caches/9.3.1/transforms/5f5a088d02bfcafd9e1f629cb3608b98/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/professor/.gradle/caches/9.3.1/transforms/5f5a088d02bfcafd9e1f629cb3608b98/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/e4ab5844cec9bda60a01719eeb959097/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/e4ab5844cec9bda60a01719eeb959097/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/2a348815e1111b426cb89482819a084c/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/2a348815e1111b426cb89482819a084c/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/a70bd638981db3aff4f66434fa9bf256/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/a70bd638981db3aff4f66434fa9bf256/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/0e462b9da63a4c3dd23de234c7014d45/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/0e462b9da63a4c3dd23de234c7014d45/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/3a9dc86e39cc87a6a543ac0e82ac7e9d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/3a9dc86e39cc87a6a543ac0e82ac7e9d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/fefacd3c7873baf8f6a36bd1c08c43e1/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/fefacd3c7873baf8f6a36bd1c08c43e1/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/a463f1c2e830034a77aff95dd696a2c5/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/a463f1c2e830034a77aff95dd696a2c5/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/a20d9ccc279c994dbdf9a13cac1ce549/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/a20d9ccc279c994dbdf9a13cac1ce549/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/7d1d2370545901de92f80dadb0a4645c/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/7d1d2370545901de92f80dadb0a4645c/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/d0f9522b8d545aab3a52ca7aebcd2ed3/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/d0f9522b8d545aab3a52ca7aebcd2ed3/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/1dccd7c48dda041e70822c809b89f93c/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/1dccd7c48dda041e70822c809b89f93c/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/dcef6b2b0153bab94c3838b07c685d5c/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/dcef6b2b0153bab94c3838b07c685d5c/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7dfd9a53174e7c02c9ea22b371886f99/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/7dfd9a53174e7c02c9ea22b371886f99/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/1a1f690303a8091819531c9842374616/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/professor/.gradle/caches/9.3.1/transforms/1a1f690303a8091819531c9842374616/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/86a295cda953cbe3d45e3c84fa1b1ff6/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/86a295cda953cbe3d45e3c84fa1b1ff6/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/professor/.gradle/caches/9.3.1/transforms/78ee137a9fe4130e129ca1283ad5d882/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/professor/.gradle/caches/9.3.1/transforms/78ee137a9fe4130e129ca1283ad5d882/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/5284df4970366f7e2ba08b6c8a8297f5/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/5284df4970366f7e2ba08b6c8a8297f5/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/52dd4858882cb099cd0b1602fe3de02a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/52dd4858882cb099cd0b1602fe3de02a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/85457a017ce0eb6df1dd9bdd44b03e47/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/professor/.gradle/caches/9.3.1/transforms/85457a017ce0eb6df1dd9bdd44b03e47/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/be864249aee6a9e2f7e6d8e036121a25/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/be864249aee6a9e2f7e6d8e036121a25/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /home/professor/.gradle/caches/9.3.1/transforms/3e3650c9eea4e44ec1bf36601354aaf3/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/professor/.gradle/caches/9.3.1/transforms/3e3650c9eea4e44ec1bf36601354aaf3/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/professor/.gradle/caches/9.3.1/transforms/b66ee2a11d42799c4aebcee277822b48/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/professor/.gradle/caches/9.3.1/transforms/b66ee2a11d42799c4aebcee277822b48/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/be864249aee6a9e2f7e6d8e036121a25/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/professor/.gradle/caches/9.3.1/transforms/be864249aee6a9e2f7e6d8e036121a25/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+permission#com.masud.moan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+uses-permission#com.masud.moan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
