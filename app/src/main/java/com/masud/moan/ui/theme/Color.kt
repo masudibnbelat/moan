@@ -23,6 +23,11 @@ val LightTextSecondary = Color(0xFF6B6862)
 
 // Accent exceptions (the user's explicit exceptions):
 // green Edit, red Delete, and the red drawing-mark colour.
+// AccentYellow (2026-11-29 fix46): the update-checking
+// colour — the drawer Update footer is yellow while it
+// checks, green when up to date, red when an update is
+// available. The user ordered these three colours himself.
+val AccentYellow = Color(0xFFF9A825)
 val AccentGreen = Color(0xFF2E7D32)
 val AccentRed = Color(0xFFC62828)
 val AccentRedDark = Color(0xFFEF5350)

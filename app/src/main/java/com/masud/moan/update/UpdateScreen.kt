@@ -2,12 +2,13 @@
 // UPDATE PAGE (2026-11-29): the last drawer item. Shows the
 // installed version and the latest GitHub release, and
 // downloads + installs the APK from inside the app — no
-// browser, no manual download. The page checks once when it
-// opens; "Check for update" re-checks by hand. No auto-check
-// anywhere else in the app, no background work: the API is
-// unauthenticated (60 requests/hour), so checking stays a
-// deliberate tap, and the check itself falls back to the web
-// redirect when the API is limited (AppUpdater).
+// browser, no manual download. The check result is SHARED
+// with the drawer footer (2026-11-29 fix46): the app checks
+// once when it opens, so this page shows that result at
+// once; "Check for update" re-checks by hand and the footer
+// dot follows. The API is unauthenticated (60 requests/hour),
+// and the check falls back to the web redirect when the API
+// is limited (AppUpdater).
 // Design: title only, % sizes, B/W like every other page.
 package com.masud.moan.update
 
@@ -34,7 +35,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -57,7 +57,9 @@ import kotlinx.coroutines.launch
 
 @Composable
 fun UpdateScreen(
-    darkTheme: Boolean
+    darkTheme: Boolean,
+    updateStatus: AppUpdater.UpdateStatus,
+    onCheck: () -> Unit
 ) {
     val context = LocalContext.current
     val colorScheme = MaterialTheme.colorScheme
@@ -84,37 +86,24 @@ fun UpdateScreen(
 
     val scope = rememberCoroutineScope()
     val currentVersion = remember(context) { AppUpdater.currentVersion(context) }
-    var latestTag by remember { mutableStateOf<String?>(null) }
-    var apkUrl by remember { mutableStateOf<String?>(null) }
-    var status by remember { mutableStateOf("Checking GitHub...") }
+    // The check result is shared with the drawer footer
+    // (fix46): the app checks once when it opens, this page
+    // shows that result. Only download messages live here.
+    var downloadStatus by remember { mutableStateOf<String?>(null) }
     var progress by remember { mutableFloatStateOf(-1f) }
     var busy by remember { mutableStateOf(false) }
 
-    val updateAvailable = latestTag != null &&
-        apkUrl != null &&
-        AppUpdater.isNewer(latestTag!!, currentVersion)
+    val latestTag = updateStatus.latestTag
+    val apkUrl = updateStatus.apkUrl
+    val updateAvailable = updateStatus.state == AppUpdater.UpdateState.AVAILABLE &&
+        apkUrl != null
 
-    fun runCheck() {
-        scope.launch {
-            busy = true
-            progress = -1f
-            status = "Checking GitHub..."
-            val result = AppUpdater.checkLatest()
-            busy = false
-            if (result.error != null) {
-                status = result.error
-            } else {
-                latestTag = result.latestTag
-                apkUrl = result.apkUrl
-                status = if (result.latestTag != null &&
-                    AppUpdater.isNewer(result.latestTag, currentVersion)
-                ) {
-                    "Update available: ${result.latestTag}"
-                } else {
-                    "You have the latest version."
-                }
-            }
-        }
+    val status = downloadStatus ?: when (updateStatus.state) {
+        AppUpdater.UpdateState.CHECKING -> "Checking GitHub..."
+        AppUpdater.UpdateState.AVAILABLE -> "Update available: $latestTag"
+        AppUpdater.UpdateState.UP_TO_DATE -> "You have the latest version."
+        AppUpdater.UpdateState.FAILED ->
+            updateStatus.error ?: "Could not check for updates. Try again."
     }
 
     fun runDownload() {
@@ -123,29 +112,30 @@ fun UpdateScreen(
         // user allows it once ("Install unknown apps"). Send
         // them to that screen instead of failing silently.
         if (!AppUpdater.canInstall(context)) {
-            status = "Allow Moan to install apps first, then tap Download again."
+            downloadStatus = "Allow Moan to install apps first, then tap Download again."
             AppUpdater.openInstallSettings(context)
             return
         }
         scope.launch {
             busy = true
             progress = 0f
-            status = "Downloading..."
+            downloadStatus = "Downloading..."
             val file = AppUpdater.downloadApk(context, url) { p -> progress = p }
             busy = false
             if (file == null) {
                 progress = -1f
-                status = "Download failed. Try again, or open the releases page."
+                downloadStatus = "Download failed. Try again, or open the releases page."
             } else {
                 progress = -1f
-                status = "Downloaded. Opening installer..."
+                downloadStatus = "Downloaded. Opening installer..."
                 AppUpdater.installApk(context, file)
             }
         }
     }
 
-    // One check when the page opens; re-checks are by hand.
-    LaunchedEffect(Unit) { runCheck() }
+    // No check on open any more (fix46): the app checked when
+    // it opened, and this page shows that shared result.
+    // "Check for update" re-checks by hand.
 
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         val minDim = minOf(maxWidth, maxHeight)
@@ -201,7 +191,7 @@ fun UpdateScreen(
                             color = onPageColor
                         )
                         Text(
-                            latestTag ?: if (busy) "Checking..." else "—",
+                            latestTag ?: if (updateStatus.state == AppUpdater.UpdateState.CHECKING) "Checking..." else "—",
                             fontWeight = FontWeight.SemiBold,
                             fontSize = (minDim * 0.034f).value.sp,
                             color = onPageColor
@@ -239,8 +229,8 @@ fun UpdateScreen(
             Spacer(modifier = Modifier.height(minDim * 0.01f))
 
             Button(
-                onClick = { runCheck() },
-                enabled = !busy,
+                onClick = { downloadStatus = null; onCheck() },
+                enabled = !busy && updateStatus.state != AppUpdater.UpdateState.CHECKING,
                 modifier = Modifier.fillMaxWidth().height(minDim * 0.16f),
                 shape = RoundedCornerShape(minDim * 0.055f),
                 colors = ButtonDefaults.buttonColors(

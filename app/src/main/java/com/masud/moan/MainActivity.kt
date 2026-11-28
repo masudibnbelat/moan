@@ -19,6 +19,12 @@
 //      THEME ROW REMOVED (2026-11-28): the drawer footer
 //      used to have its own theme switch — the top bar's
 //      sun/moon button is the only theme control now.
+//      UPDATE FOOTER (2026-11-29 fix46): the footer is now
+//      the Update entry — pinned at the bottom of the
+//      drawer, always visible, with a live status dot
+//      (yellow = checking, green = up to date, red =
+//      update available). The app checks once when it
+//      opens; the result is shared with the Update page.
 //   2. THEME: one source of truth — ThemePrefs. The sun /
 //      moon button (top-right, every page) saves an explicit
 //      choice, and the SAME darkTheme boolean is passed to
@@ -43,6 +49,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.tween
@@ -61,13 +69,16 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -79,6 +90,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -93,6 +105,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
@@ -105,9 +118,13 @@ import com.masud.moan.navigation.ToolRoute
 import com.masud.moan.network.NetworkScreen
 import com.masud.moan.spy.SpyScreen
 import com.masud.moan.thirdeye.ThirdEyeScreen
+import com.masud.moan.update.AppUpdater
 import com.masud.moan.update.UpdateScreen
 import com.masud.moan.ui.drawerSwipe
 import com.masud.moan.ui.theme.MoanTheme
+import com.masud.moan.ui.theme.AccentGreen
+import com.masud.moan.ui.theme.AccentRed
+import com.masud.moan.ui.theme.AccentYellow
 import com.masud.moan.ui.theme.ThemePrefs
 import kotlinx.coroutines.launch
 
@@ -155,6 +172,24 @@ private fun ToolsHub(
     val scope = rememberCoroutineScope()
     var route by remember { mutableStateOf(ToolRoute.HOME) }
     val openDrawer: () -> Unit = { scope.launch { drawerState.open() } }
+    // UPDATE STATE (2026-11-29 fix46): checked ONCE when
+    // the app opens, shared by the drawer footer and the
+    // Update page — one source of truth, one API call.
+    val context = LocalContext.current
+    var updateStatus by remember {
+        mutableStateOf(
+            AppUpdater.UpdateStatus(AppUpdater.UpdateState.CHECKING, null, null, null)
+        )
+    }
+    val recheckUpdate: () -> Unit = {
+        scope.launch {
+            updateStatus = AppUpdater.UpdateStatus(
+                AppUpdater.UpdateState.CHECKING, null, null, null
+            )
+            updateStatus = AppUpdater.checkStatus(AppUpdater.currentVersion(context))
+        }
+    }
+    LaunchedEffect(Unit) { recheckUpdate() }
     val colorScheme = MaterialTheme.colorScheme
     // Drawer sizes are % of the screen width (the app rule:
     // no fixed dp except 1dp hairlines). The drawer sheet is
@@ -176,10 +211,21 @@ private fun ToolsHub(
                 drawerContainerColor = colorScheme.surface,
                 drawerContentColor = colorScheme.onBackground
             ) {
+                // SCROLLABLE (2026-11-29 fix45): 9 items now
+                // (Update last) and the list is taller than
+                // the screen — the Update row was cut off at
+                // the bottom and unreachable. The whole drawer
+                // content scrolls, header included.
+                // The list scrolls; the Update footer below
+                // stays pinned at the bottom (fix46).
                 Column(
                     modifier = Modifier.fillMaxSize()
                         .padding(horizontal = drawerW * 0.09f, vertical = drawerW * 0.07f)
                 ) {
+                    Column(
+                        modifier = Modifier.weight(1f)
+                            .verticalScroll(rememberScrollState())
+                    ) {
                     // MINIMAL (2026-11-27): title only — the
                     // waveform logo + "Moan", no subtitle.
                     Row(
@@ -200,7 +246,7 @@ private fun ToolsHub(
                             color = colorScheme.onBackground
                         )
                     }
-                    ToolRoute.entries.forEach { item ->
+                    ToolRoute.entries.filter { it != ToolRoute.UPDATE }.forEach { item ->
                         val selected = item == route
                         Row(
                             modifier = Modifier.fillMaxWidth()
@@ -249,8 +295,82 @@ private fun ToolsHub(
                     }
                     // No theme row here any more (2026-11-28):
                     // the top bar's sun/moon button is the only
-                    // theme control. The drawer ends after the
-                    // last tool item.
+                    // theme control.
+                    }
+                    // UPDATE FOOTER (2026-11-29 fix46): pinned
+                    // at the bottom of the drawer — always
+                    // visible, never scrolled away. It is no
+                    // longer a scrolling list item (it was cut
+                    // off at the bottom of the screen). The dot
+                    // + status text show the live update state:
+                    // yellow = checking, green = up to date,
+                    // red = update available, grey = check
+                    // failed. Tapping it opens the Update page.
+                    HorizontalDivider(
+                        thickness = 1.dp,
+                        color = colorScheme.surfaceVariant,
+                        modifier = Modifier.padding(vertical = drawerW * 0.04f)
+                    )
+                    val updateSelected = route == ToolRoute.UPDATE
+                    val updateDotColor = when (updateStatus.state) {
+                        AppUpdater.UpdateState.CHECKING -> AccentYellow
+                        AppUpdater.UpdateState.UP_TO_DATE -> AccentGreen
+                        AppUpdater.UpdateState.AVAILABLE -> AccentRed
+                        AppUpdater.UpdateState.FAILED -> colorScheme.onSurfaceVariant
+                    }
+                    val updateStatusText = when (updateStatus.state) {
+                        AppUpdater.UpdateState.CHECKING -> "Checking..."
+                        AppUpdater.UpdateState.UP_TO_DATE -> "Up to date"
+                        AppUpdater.UpdateState.AVAILABLE ->
+                            "${updateStatus.latestTag} available"
+                        AppUpdater.UpdateState.FAILED -> "Check failed"
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth()
+                            .clip(RoundedCornerShape(drawerW * 0.07f))
+                            .background(
+                                if (updateSelected) colorScheme.onBackground
+                                else colorScheme.surface
+                            )
+                            .clickable {
+                                route = ToolRoute.UPDATE
+                                scope.launch { drawerState.close() }
+                            }
+                            .padding(horizontal = drawerW * 0.07f, vertical = drawerW * 0.09f),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            Icons.Default.SystemUpdate,
+                            contentDescription = null,
+                            modifier = Modifier.size(drawerW * 0.11f),
+                            tint = if (updateSelected) colorScheme.background
+                            else colorScheme.onBackground
+                        )
+                        Spacer(modifier = Modifier.width(drawerW * 0.08f))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                ToolRoute.UPDATE.title,
+                                fontWeight = if (updateSelected) FontWeight.Bold else FontWeight.Medium,
+                                fontSize = (drawerW * 0.075f).value.sp,
+                                color = if (updateSelected) colorScheme.background else colorScheme.onBackground,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Text(
+                                updateStatusText,
+                                fontSize = (drawerW * 0.055f).value.sp,
+                                color = updateDotColor,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                        Spacer(modifier = Modifier.width(drawerW * 0.05f))
+                        Box(
+                            modifier = Modifier.size(drawerW * 0.05f)
+                                .clip(CircleShape)
+                                .background(updateDotColor)
+                        )
+                    }
                 }
             }
         }
@@ -342,7 +462,9 @@ private fun ToolsHub(
                         darkTheme = darkTheme
                     )
                     ToolRoute.UPDATE -> UpdateScreen(
-                        darkTheme = darkTheme
+                        darkTheme = darkTheme,
+                        updateStatus = updateStatus,
+                        onCheck = recheckUpdate
                     )
                     }
                 }

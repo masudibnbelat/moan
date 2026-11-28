@@ -60,6 +60,34 @@ object AppUpdater {
         val error: String?
     )
 
+    // UPDATE STATE (2026-11-29 fix46): the live state the
+    // drawer footer shows — yellow while checking, green
+    // when up to date, red when an update is available.
+    enum class UpdateState { CHECKING, UP_TO_DATE, AVAILABLE, FAILED }
+
+    data class UpdateStatus(
+        val state: UpdateState,
+        val latestTag: String?,
+        val apkUrl: String?,
+        val error: String?
+    )
+
+    // One check, mapped to the footer state. Never throws
+    // (checkLatest() never throws).
+    suspend fun checkStatus(currentVersion: String): UpdateStatus {
+        val result = checkLatest()
+        if (result.error != null) {
+            return UpdateStatus(UpdateState.FAILED, null, null, result.error)
+        }
+        val tag = result.latestTag
+            ?: return UpdateStatus(UpdateState.FAILED, null, null, "No release found yet.")
+        return if (isNewer(tag, currentVersion)) {
+            UpdateStatus(UpdateState.AVAILABLE, tag, result.apkUrl, null)
+        } else {
+            UpdateStatus(UpdateState.UP_TO_DATE, tag, null, null)
+        }
+    }
+
     private val apiClient = OkHttpClient.Builder()
         .connectTimeout(15, TimeUnit.SECONDS)
         .readTimeout(30, TimeUnit.SECONDS)
