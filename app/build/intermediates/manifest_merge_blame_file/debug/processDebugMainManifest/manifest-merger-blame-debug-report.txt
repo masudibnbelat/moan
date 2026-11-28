@@ -1,0 +1,478 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!-- Location: app/src/main/AndroidManifest.xml -->
+3<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+4    package="com.masud.moan"
+5    android:versionCode="1"
+6    android:versionName="1.0" >
+7
+8    <uses-sdk
+8-->INJECTED
+9        android:minSdkVersion="26"
+9-->INJECTED
+10        android:targetSdkVersion="36" />
+10-->INJECTED
+11
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:5:5-67
+12-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:5:22-64
+13    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+13-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:6:5-80
+13-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:6:22-77
+14    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+14-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:7:5-78
+14-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:7:22-75
+15    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+15-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:8:5-73
+15-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:8:22-70
+16    <uses-permission android:name="android.permission.CAMERA" />
+16-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:9:5-65
+16-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:9:22-62
+17    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+17-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:10:5-71
+17-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:10:22-68
+18    <uses-permission android:name="android.permission.WAKE_LOCK" />
+18-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:11:5-68
+18-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:11:22-65
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+19-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:12:5-77
+19-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:12:22-74
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+20-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:13:5-94
+20-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:13:22-91
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+21-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:14:5-89
+21-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:14:22-86
+22    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+22-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:15:5-84
+22-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:15:22-81
+23    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+23-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:16:5-88
+23-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:16:22-85
+24    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+24-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:17:5-87
+24-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:17:22-84
+25    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+25-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:18:5-77
+25-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:18:22-74
+26    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+26-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:19:5-81
+26-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:19:22-78
+27    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+27-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:20:5-75
+27-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:20:22-72
+28
+29    <uses-feature
+29-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:22:5-85
+30        android:name="android.hardware.camera"
+30-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:22:19-57
+31        android:required="false" />
+31-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:22:58-82
+32
+33    <permission
+33-->[androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+34        android:name="com.masud.moan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+34-->[androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+35        android:protectionLevel="signature" />
+35-->[androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+36
+37    <uses-permission android:name="com.masud.moan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+37-->[androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+37-->[androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+38
+39    <application
+39-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:24:5-184:19
+40        android:allowBackup="true"
+40-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:25:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.16.0] /home/professor/.gradle/caches/9.3.1/transforms/9df267d41a213e03c90fe3229731b33d/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+42        android:debuggable="true"
+43        android:extractNativeLibs="false"
+43-->INJECTED
+44        android:icon="@mipmap/ic_launcher"
+44-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:26:9-43
+45        android:label="Moan"
+45-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:28:9-29
+46        android:roundIcon="@mipmap/ic_launcher_round"
+46-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:27:9-54
+47        android:supportsRtl="true"
+47-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:29:9-35
+48        android:theme="@style/Theme.Moan" >
+48-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:30:9-42
+49        <activity
+49-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:31:9-39:20
+50            android:name="com.masud.moan.MainActivity"
+50-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:32:13-41
+51            android:exported="true"
+51-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:33:13-36
+52            android:theme="@style/Theme.Moan" >
+52-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:34:13-46
+53            <intent-filter>
+53-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:35:13-38:29
+54                <action android:name="android.intent.action.MAIN" />
+54-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:36:17-69
+54-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:36:25-66
+55
+56                <category android:name="android.intent.category.LAUNCHER" />
+56-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:37:17-77
+56-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:37:27-74
+57            </intent-filter>
+58        </activity>
+59        <activity
+59-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:41:9-48:75
+60            android:name="com.masud.moan.hardcore.BallPanelActivity"
+60-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:42:13-55
+61            android:excludeFromRecents="true"
+61-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:44:13-46
+62            android:exported="false"
+62-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:43:13-37
+63            android:launchMode="singleTop"
+63-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:45:13-43
+64            android:noHistory="true"
+64-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:46:13-37
+65            android:taskAffinity="com.masud.moan.ballpanel"
+65-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:47:13-60
+66            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+66-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:48:13-72
+67
+68        <!--
+69             TASK FIX (2026-11-28): the toolbar had no taskAffinity,
+70             so it opened inside the app's task and dragged the whole
+71             Moan app (Spy page) to the front with it. Its own task
+72             means only the toolbar appears over whatever app is in
+73             front. No noHistory: the toolbar must survive Home.
+74        -->
+75        <activity
+75-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:55:9-61:75
+76            android:name="com.masud.moan.spy.SpyScreenRecordToolbarActivity"
+76-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:56:13-63
+77            android:excludeFromRecents="true"
+77-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:58:13-46
+78            android:exported="false"
+78-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:57:13-37
+79            android:launchMode="singleTop"
+79-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:59:13-43
+80            android:taskAffinity="com.masud.moan.toolbar"
+80-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:60:13-58
+81            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+81-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:61:13-72
+82        <activity
+82-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:63:9-70:75
+83            android:name="com.masud.moan.spy.ScreenRecordStarterActivity"
+83-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:64:13-60
+84            android:excludeFromRecents="true"
+84-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:66:13-46
+85            android:exported="false"
+85-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:65:13-37
+86            android:launchMode="singleTop"
+86-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:67:13-43
+87            android:noHistory="true"
+87-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:68:13-37
+88            android:taskAffinity="com.masud.moan.screenrecord"
+88-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:69:13-63
+89            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+89-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:70:13-72
+90
+91        <!--
+92             WHATSAPP OPENER (2026-11-28, fix40) — ported from
+93             CalNyx. A number tapped in ANY other app (Messenger,
+94             Signal, WhatsApp, Telegram, browser, ...) offers
+95             Moan in the chooser; picking it opens that number's
+96             WhatsApp chat directly. No UI: the activity opens
+97             WhatsApp and finishes. The label is what the
+98             chooser shows under Moan's icon.
+99        -->
+100        <activity
+100-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:79:9-100:20
+101            android:name="com.masud.moan.network.WhatsAppOpenerActivity"
+101-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:80:13-59
+102            android:excludeFromRecents="true"
+102-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:82:13-46
+103            android:exported="true"
+103-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:81:13-36
+104            android:label="Open in WhatsApp"
+104-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:83:13-45
+105            android:launchMode="singleTop"
+105-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:84:13-43
+106            android:noHistory="true"
+106-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:85:13-37
+107            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+107-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:86:13-72
+108            <intent-filter>
+108-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:87:13-93:29
+109                <action android:name="android.intent.action.VIEW" />
+109-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:88:17-69
+109-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:88:25-66
+110                <action android:name="android.intent.action.DIAL" />
+110-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:89:17-69
+110-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:89:25-66
+111
+112                <category android:name="android.intent.category.DEFAULT" />
+112-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:90:17-76
+112-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:90:27-73
+113                <category android:name="android.intent.category.BROWSABLE" />
+113-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:91:17-78
+113-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:91:27-75
+114
+115                <data android:scheme="tel" />
+115-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:92:17-46
+115-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:92:23-43
+116            </intent-filter>
+117            <intent-filter>
+117-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:94:13-99:29
+118                <action android:name="android.intent.action.VIEW" />
+118-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:88:17-69
+118-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:88:25-66
+119
+120                <category android:name="android.intent.category.DEFAULT" />
+120-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:90:17-76
+120-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:90:27-73
+121                <category android:name="android.intent.category.BROWSABLE" />
+121-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:91:17-78
+121-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:91:27-75
+122
+123                <data
+123-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:92:17-46
+124                    android:host="wa.me"
+124-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:98:46-66
+125                    android:scheme="https" />
+125-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:92:23-43
+126            </intent-filter>
+127        </activity>
+128
+129        <service
+129-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:102:9-105:58
+130            android:name="com.masud.moan.hardcore.FloatingBallService"
+130-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:103:13-57
+131            android:exported="false"
+131-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:104:13-37
+132            android:foregroundServiceType="specialUse" />
+132-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:105:13-55
+133        <service
+133-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:106:9-108:40
+134            android:name="com.masud.moan.hardcore.OrientationService"
+134-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:107:13-56
+135            android:exported="false" />
+135-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:108:13-37
+136        <service
+136-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:109:9-112:56
+137            android:name="com.masud.moan.clipboard.ClipboardService"
+137-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:110:13-55
+138            android:exported="false"
+138-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:111:13-37
+139            android:foregroundServiceType="dataSync" />
+139-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:112:13-53
+140        <service
+140-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:113:9-116:63
+141            android:name="com.masud.moan.thirdeye.ScreenRecordService"
+141-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:114:13-57
+142            android:exported="false"
+142-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:115:13-37
+143            android:foregroundServiceType="mediaProjection" />
+143-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:116:13-60
+144        <service
+144-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:117:9-120:63
+145            android:name="com.masud.moan.thirdeye.ScreenStreamService"
+145-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:118:13-57
+146            android:exported="false"
+146-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:119:13-37
+147            android:foregroundServiceType="mediaProjection" />
+147-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:120:13-60
+148        <service
+148-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:121:9-124:54
+149            android:name="com.masud.moan.thirdeye.CameraLiveService"
+149-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:122:13-55
+150            android:exported="false"
+150-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:123:13-37
+151            android:foregroundServiceType="camera" />
+151-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:124:13-51
+152        <service
+152-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:125:9-128:65
+153            android:name="com.masud.moan.spy.SpyService"
+153-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:126:13-43
+154            android:exported="false"
+154-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:127:13-37
+155            android:foregroundServiceType="camera|microphone" />
+155-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:128:13-62
+156        <service
+156-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:129:9-132:63
+157            android:name="com.masud.moan.spy.SpyScreenRecordService"
+157-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:130:13-55
+158            android:exported="false"
+158-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:131:13-37
+159            android:foregroundServiceType="mediaProjection" />
+159-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:132:13-60
+160        <service
+160-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:134:9-144:19
+161            android:name="com.masud.moan.hardcore.PowerService"
+161-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:135:13-50
+162            android:exported="false"
+162-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:136:13-37
+163            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+163-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:137:13-79
+164            <intent-filter>
+164-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:138:13-140:29
+165                <action android:name="android.accessibilityservice.AccessibilityService" />
+165-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:139:17-92
+165-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:139:25-89
+166            </intent-filter>
+167
+168            <meta-data
+168-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:141:13-143:72
+169                android:name="android.accessibilityservice"
+169-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:142:17-60
+170                android:resource="@xml/accessibility_service_config" />
+170-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:143:17-69
+171        </service>
+172        <service
+172-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:146:9-157:19
+173            android:name="com.masud.moan.applock.AppLockService"
+173-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:147:13-51
+174            android:exported="false"
+174-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:148:13-37
+175            android:label="Moan"
+175-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:149:13-33
+176            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+176-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:150:13-79
+177            <intent-filter>
+177-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:138:13-140:29
+178                <action android:name="android.accessibilityservice.AccessibilityService" />
+178-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:139:17-92
+178-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:139:25-89
+179            </intent-filter>
+180
+181            <meta-data
+181-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:141:13-143:72
+182                android:name="android.accessibilityservice"
+182-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:142:17-60
+183                android:resource="@xml/app_lock_service_config" />
+183-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:143:17-69
+184        </service>
+185
+186        <receiver
+186-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:159:9-165:20
+187            android:name="com.masud.moan.hardcore.OrientationBootReceiver"
+187-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:160:13-61
+188            android:exported="false" >
+188-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:161:13-37
+189            <intent-filter>
+189-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:162:13-164:29
+190                <action android:name="android.intent.action.BOOT_COMPLETED" />
+190-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:163:17-79
+190-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:163:25-76
+191            </intent-filter>
+192        </receiver>
+193        <receiver
+193-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:167:9-173:20
+194            android:name="com.masud.moan.clipboard.ClipboardBootReceiver"
+194-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:168:13-60
+195            android:exported="false" >
+195-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:169:13-37
+196            <intent-filter>
+196-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:162:13-164:29
+197                <action android:name="android.intent.action.BOOT_COMPLETED" />
+197-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:163:17-79
+197-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:163:25-76
+198            </intent-filter>
+199        </receiver>
+200
+201        <provider
+201-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:175:9-183:20
+202            android:name="androidx.core.content.FileProvider"
+202-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:176:13-62
+203            android:authorities="com.masud.moan.fileprovider"
+203-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:177:13-62
+204            android:exported="false"
+204-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:178:13-37
+205            android:grantUriPermissions="true" >
+205-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:179:13-47
+206            <meta-data
+206-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:180:13-182:54
+207                android:name="android.support.FILE_PROVIDER_PATHS"
+207-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:181:17-67
+208                android:resource="@xml/file_paths" />
+208-->/run/media/professor/67f1c1f1-0aed-4102-a6a3-f70a6fb740f4/Code/MY Works/12 Android/moan/app/src/main/AndroidManifest.xml:182:17-51
+209        </provider>
+210
+211        <activity
+211-->[androidx.compose.ui:ui-tooling-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/281e6b86ec797c6f0a197c8c0af66376/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+212            android:name="androidx.compose.ui.tooling.PreviewActivity"
+212-->[androidx.compose.ui:ui-tooling-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/281e6b86ec797c6f0a197c8c0af66376/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+213            android:exported="true" />
+213-->[androidx.compose.ui:ui-tooling-android:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/281e6b86ec797c6f0a197c8c0af66376/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+214        <activity
+214-->[androidx.compose.ui:ui-test-manifest:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/96bc8c33849e995a13b9fcd65eb1bcf7/transformed/ui-test-manifest-1.9.1/AndroidManifest.xml:23:9-26:79
+215            android:name="androidx.activity.ComponentActivity"
+215-->[androidx.compose.ui:ui-test-manifest:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/96bc8c33849e995a13b9fcd65eb1bcf7/transformed/ui-test-manifest-1.9.1/AndroidManifest.xml:24:13-63
+216            android:exported="true"
+216-->[androidx.compose.ui:ui-test-manifest:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/96bc8c33849e995a13b9fcd65eb1bcf7/transformed/ui-test-manifest-1.9.1/AndroidManifest.xml:25:13-36
+217            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+217-->[androidx.compose.ui:ui-test-manifest:1.9.1] /home/professor/.gradle/caches/9.3.1/transforms/96bc8c33849e995a13b9fcd65eb1bcf7/transformed/ui-test-manifest-1.9.1/AndroidManifest.xml:26:13-76
+218
+219        <provider
+219-->[androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+220            android:name="androidx.startup.InitializationProvider"
+220-->[androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+221            android:authorities="com.masud.moan.androidx-startup"
+221-->[androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+222            android:exported="false" >
+222-->[androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+223            <meta-data
+223-->[androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+224                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+224-->[androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+225                android:value="androidx.startup" />
+225-->[androidx.emoji2:emoji2:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/ae18f49165d00c369669b240d059ae91/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+226            <meta-data
+226-->[androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
+227                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+227-->[androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
+228                android:value="androidx.startup" />
+228-->[androidx.lifecycle:lifecycle-process:2.9.0] /home/professor/.gradle/caches/9.3.1/transforms/8a438a9e02f8157b70e7f68d1754a81c/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
+229            <meta-data
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+230                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+230-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+231                android:value="androidx.startup" />
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+232        </provider>
+233
+234        <receiver
+234-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+235            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+235-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+236            android:directBootAware="false"
+236-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+237            android:enabled="true"
+237-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+238            android:exported="true"
+238-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+239            android:permission="android.permission.DUMP" >
+239-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+240            <intent-filter>
+240-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+241                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+241-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+241-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+242            </intent-filter>
+243            <intent-filter>
+243-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+244                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+244-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+244-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+245            </intent-filter>
+246            <intent-filter>
+246-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+247                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+247-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+247-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+248            </intent-filter>
+249            <intent-filter>
+249-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+250                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+250-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+250-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/professor/.gradle/caches/9.3.1/transforms/156e10f55aa9ca50c8613355915fa87c/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+251            </intent-filter>
+252        </receiver>
+253    </application>
+254
+255</manifest>

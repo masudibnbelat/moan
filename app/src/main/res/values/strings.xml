@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Location: app/src/main/res/values/strings.xml -->
+<resources>
+    <string name="accessibility_service_description">Lets Moan open the Power Menu and Lock Screen from Hardcore.</string>
+    <string name="app_lock_service_description">Lets Moan lock apps, and open the Power Menu, Lock Screen and Screenshot from the floating ball panel.</string>
+</resources>
